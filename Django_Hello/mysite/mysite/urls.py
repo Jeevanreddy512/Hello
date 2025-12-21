@@ -22,4 +22,6 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('hello', views.hello_world),
     path('greet/<str:name>/', views.greet),
+    path('welcome/', views.welcome),
+    path('employees/', views.employee_list),
 ]

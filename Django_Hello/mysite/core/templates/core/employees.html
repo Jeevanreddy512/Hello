@@ -1,0 +1,6 @@
+<h2>Employee List</h2>
+<ul>
+    {% for emp in employees %}
+        <li>{{ emp.name }} - {{ emp.technology }} - {{ emp.experience }} yrs</li>
+    {% endfor %}
+</ul>
