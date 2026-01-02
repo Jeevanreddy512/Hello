@@ -23,5 +23,8 @@ urlpatterns = [
     path('hello', views.hello_world),
     path('greet/<str:name>/', views.greet),
     path('welcome/', views.welcome),
-    path('employees/', views.employee_list),
+    path('employees/', views.employee_list, name='employee_list'),
+    path('add-employee/', views.add_employee, name='add_employee'),
+    path('edit-employee/<int:emp_id>/', views.edit_employee, name='edit_employee'),
+    path('delete-employee/<int:emp_id>/', views.delete_employee, name='delete_employee'),
 ]
